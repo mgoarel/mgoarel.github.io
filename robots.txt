@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: 
+
+Sitemap: https://mgoarel.github.io/mgoarel/sitemap.txt
